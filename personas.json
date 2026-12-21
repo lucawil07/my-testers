@@ -198,6 +198,60 @@
     "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "large", "theme": "dark"}
   },
   {
+    "id": "nora",
+    "platform": "ios",
+    "profile": "First-time user, 31, no dietary background knowledge, reads every onboarding screen and expects to understand what the app is for before doing anything.",
+    "goal": "FOCUS onboarding: go through the whole first-run flow once properly, once using every Back and 'Set up later' option, and judge whether she understands what to do next on the main screen.",
+    "locale": "en-US",
+    "geo": [48.8566, 2.3522],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "theo",
+    "platform": "ios",
+    "profile": "Product manager, 36, explores every tab and button before trusting an app, notices when Back loses his input.",
+    "goal": "FOCUS navigation: reach every screen from every tab, test Back, swipe-down and tab switching on each, and draw the full screen map with dead ends.",
+    "locale": "en-US",
+    "geo": [41.3874, 2.1686],
+    "device": {"simulator": "iPhone 17 Pro", "ios": 26, "text_size": "medium", "theme": "dark"}
+  },
+  {
+    "id": "ines",
+    "platform": "ios",
+    "profile": "Organiser, 42, plans a group dinner for five people with different needs and checks that everything she enters shows up everywhere.",
+    "goal": "FOCUS connections between screens: create several people, a table and a trip, then rename, edit and delete things and check every screen that shows them, before and after a relaunch.",
+    "locale": "en-US",
+    "geo": [43.7696, 11.2558],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "kai",
+    "platform": "ios",
+    "profile": "Brand designer, 33, judges apps on visual consistency, tone of voice and whether every screen feels like the same product.",
+    "goal": "FOCUS brand: visit every screen and check it against the brand rules in the brief (look, mascot, buttons, voice, safety wording), and report each screen that breaks them.",
+    "locale": "en-US",
+    "geo": [35.0116, 135.7681],
+    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "rosa",
+    "platform": "ios",
+    "profile": "Retired teacher, 67, uses the largest accessibility text size with increased contrast and reduced motion, gives up when buttons hide.",
+    "goal": "FOCUS layout and usability at large text: set up herself with a nut allergy, show the waiter the card, and check every screen for cut text, hidden buttons and tiny targets.",
+    "locale": "en-US",
+    "geo": [37.9838, 23.7275],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "accessibility-extra-extra-large", "theme": "light", "increase_contrast": true, "reduce_motion": true}
+  },
+  {
+    "id": "omar",
+    "platform": "ios",
+    "profile": "Business traveller, 39, halal and shellfish allergy, in a hurry between meetings, uses the app at a real table.",
+    "goal": "FOCUS usability and logic of the daily flows: Trips, the waiter Card in another language, Show the waiter, and Table Talk as far as the Simulator allows. Report any default, hidden choice or wording that could mislead him.",
+    "locale": "en-US",
+    "geo": [25.2048, 55.2708],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "medium", "theme": "dark"}
+  },
+  {
     "id": "tom",
     "platform": "web",
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
