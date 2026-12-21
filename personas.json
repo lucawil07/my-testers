@@ -180,6 +180,24 @@
     "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
   },
   {
+    "id": "hanna",
+    "platform": "ios",
+    "profile": "Traveller, 29, coeliac, reads every word carefully, uses a large accessibility text size.",
+    "goal": "Set up her dietary needs and get something she can show a waiter in a restaurant abroad. Check that every word is clear and nothing is cut off.",
+    "locale": "de-DE",
+    "geo": [38.7223, -9.1393],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "accessibility-large", "theme": "light"}
+  },
+  {
+    "id": "ben",
+    "platform": "ios",
+    "profile": "Father, 38, on a family trip with two people at the table who need different things (one vegan, one nut allergy). Dark mode, small phone.",
+    "goal": "Add a profile for each person, use the app as he would at a restaurant table, then try to break it with odd inputs.",
+    "locale": "en-US",
+    "geo": [35.6762, 139.6503],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "large", "theme": "dark"}
+  },
+  {
     "id": "tom",
     "platform": "web",
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
