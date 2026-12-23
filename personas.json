@@ -204,7 +204,7 @@
     "goal": "FOCUS onboarding: go through the whole first-run flow once properly, once using every Back and 'Set up later' option, and judge whether she understands what to do next on the main screen.",
     "locale": "en-US",
     "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light"}
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-menuScanSample"]}
   },
   {
     "id": "theo",
@@ -213,7 +213,7 @@
     "goal": "FOCUS navigation: reach every screen from every tab, test Back, swipe-down and tab switching on each, and draw the full screen map with dead ends.",
     "locale": "en-US",
     "geo": [41.3874, 2.1686],
-    "device": {"simulator": "iPhone 17 Pro", "ios": 26, "text_size": "medium", "theme": "dark"}
+    "device": {"simulator": "iPhone 17 Pro", "ios": 26, "text_size": "medium", "theme": "dark", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
   },
   {
     "id": "ines",
@@ -222,7 +222,7 @@
     "goal": "FOCUS connections between screens: create several people, a table and a trip, then rename, edit and delete things and check every screen that shows them, before and after a relaunch.",
     "locale": "en-US",
     "geo": [43.7696, 11.2558],
-    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light"}
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-menuScanSample"]}
   },
   {
     "id": "kai",
@@ -231,7 +231,7 @@
     "goal": "FOCUS brand: visit every screen and check it against the brand rules in the brief (look, mascot, buttons, voice, safety wording), and report each screen that breaks them.",
     "locale": "en-US",
     "geo": [35.0116, 135.7681],
-    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "large", "theme": "light"}
+    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
   },
   {
     "id": "rosa",
@@ -240,7 +240,7 @@
     "goal": "FOCUS layout and usability at large text: set up herself with a nut allergy, show the waiter the card, and check every screen for cut text, hidden buttons and tiny targets.",
     "locale": "en-US",
     "geo": [37.9838, 23.7275],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "accessibility-extra-extra-large", "theme": "light", "increase_contrast": true, "reduce_motion": true}
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "accessibility-extra-extra-large", "theme": "light", "increase_contrast": true, "reduce_motion": true, "launch_args": ["-testerDemo", "-menuScanSample"]}
   },
   {
     "id": "omar",
@@ -249,7 +249,7 @@
     "goal": "FOCUS usability and logic of the daily flows: Trips, the waiter Card in another language, Show the waiter, and Table Talk as far as the Simulator allows. Report any default, hidden choice or wording that could mislead him.",
     "locale": "en-US",
     "geo": [25.2048, 55.2708],
-    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "medium", "theme": "dark"}
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "medium", "theme": "dark", "launch_args": ["-testerDemo", "-menuScanSample"]}
   },
   {
     "id": "tom",
@@ -286,5 +286,59 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "mila",
+    "platform": "ios",
+    "profile": "Motion designer, 30, works on native iPhone apps, sees every cut and every movement without a reason.",
+    "goal": "FOCUS motion in Table Talk and Card: film every step from the first question to the results, the next dish and back, 'Show it big' and 'Show the waiter', and judge whether one object leads from each state to the next.",
+    "locale": "en-US",
+    "geo": [52.3676, 4.9041],
+    "device": {"simulator": "iPhone 17 Pro", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
+  },
+  {
+    "id": "jun",
+    "platform": "ios",
+    "profile": "Animator, 41, dark mode, expects that a page grows out of what he touched and goes back there.",
+    "goal": "FOCUS motion everywhere else: film tab changes, opening and closing people, tables, trips, sheets, the menu scan and onboarding steps, and list where the movement is missing, wrong or best.",
+    "locale": "en-US",
+    "geo": [37.5665, 126.978],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "dark", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
+  },
+  {
+    "id": "sofia",
+    "platform": "ios",
+    "profile": "Art director, 45, reviews apps for a design award, short on time, strict about hierarchy and spacing.",
+    "goal": "FOCUS design: visit every main screen in dark mode, say for each what the eye sees first and whether that is right, and compare the screens with each other.",
+    "locale": "en-US",
+    "geo": [45.4642, 9.19],
+    "device": {"simulator": "iPhone 17 Pro Max", "ios": 26, "text_size": "large", "theme": "dark", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
+  },
+  {
+    "id": "paula",
+    "platform": "ios",
+    "profile": "Nurse, 52, English is her third language, reads slowly and word by word.",
+    "goal": "FOCUS text: go through onboarding and every screen, collect each sentence she has to read twice, and write a simpler version of it.",
+    "locale": "en-US",
+    "geo": [38.7223, -9.1393],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "extra-large", "theme": "light", "launch_args": ["-testerDemo", "-menuScanSample"]}
+  },
+  {
+    "id": "david",
+    "platform": "ios",
+    "profile": "Father, 44, hungry, one hand free, waiter waiting, dim restaurant.",
+    "goal": "FOCUS the real moment: from opening the app to a result for a table of four in as few steps as possible, three dishes in a row, then judge what slowed him down and what he had to think about.",
+    "locale": "en-US",
+    "geo": [41.9028, 12.4964],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "dark", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
+  },
+  {
+    "id": "diego",
+    "platform": "ios",
+    "profile": "Waiter, 27, reads Spanish, gets a stranger's phone handed over in a full restaurant.",
+    "goal": "FOCUS the waiter's side: choose Spanish, then judge the card, 'Show the waiter', 'Show it big' and the confirmation buttons. Is it clear within three seconds what the guest needs and what he should do?",
+    "locale": "en-US",
+    "geo": [40.4168, -3.7038],
+    "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
   }
 ]

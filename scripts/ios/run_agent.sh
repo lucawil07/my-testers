@@ -33,7 +33,13 @@ BID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist" 2
 if [ -n "$BID" ] && [ "$BID" != "$APP_ID" ]; then echo "Bundle id read from the app (differs from app_id)"; APP_ID=$BID; fi
 export APP_ID
 case "$APP_ID" in ""|*[!A-Za-z0-9._-]*) echo "::error::invalid bundle id from the app or app_id: refusing to launch it"; exit 1 ;; esac
-xcrun simctl launch "$UDID" "$APP_ID"; sleep 8
+# Optional launch arguments of the persona (device.launch_args), also used when the agent relaunches the app
+LAUNCH_ARGS=$(python3 -c "import json,os
+p=next((x for x in json.load(open('personas.json')) if x['id']==os.environ['PERSONA']),{})
+a=(p.get('device') or {}).get('launch_args') or []
+print(' '.join(x for x in a if all(c.isalnum() or c in '-_.' for c in x)))")
+export LAUNCH_ARGS
+xcrun simctl launch "$UDID" "$APP_ID" $LAUNCH_ARGS; sleep 8
 # First capture stores the screen width in points for gesture.sh
 python3 scripts/ios/screen.py "$RUNNER_TEMP/warmup" 00 >/dev/null 2>&1 || true
 # Optional screen recording, kept in results/ (encrypted like the rest)
@@ -50,7 +56,7 @@ if [ "$AGENT_CLI" = opencode ] || [ "$AGENT_CLI" = gemini ]; then   # these run 
   echo "::error title=ios testers::model ${MODEL} runs the Android testers only for now: use a Claude or Codex model for ios"
   exit 1
 fi
-ALLOWED="Bash(bash scripts/ios/gesture.sh:*),Bash(python3 scripts/ios/screen.py:*),Bash(python3 scripts/ios/type.py:*),Bash(sleep:*),Bash(ls:*),Bash(mkdir:*),Read(AGENT_BRIEF.md),Read(briefs/**),Read(personas.json),Read(bug_report.md),Read(results/**),Write(./results/**),Edit(./results/**)"
+ALLOWED="Bash(bash scripts/ios/gesture.sh:*),Bash(bash scripts/ios/motion.sh:*),Bash(python3 scripts/ios/screen.py:*),Bash(python3 scripts/ios/type.py:*),Bash(sleep:*),Bash(ls:*),Bash(mkdir:*),Read(AGENT_BRIEF.md),Read(briefs/**),Read(personas.json),Read(bug_report.md),Read(results/**),Write(./results/**),Edit(./results/**)"
 PROMPT="Read $BRIEF and personas.json, then do the mission until the final report. PERSONA=$PERSONA PLATFORM=ios APP_ID=$APP_ID. Device: $DEVICE, text size ${TEXT_SIZE:-large}, theme ${THEME:-light}${A11Y}, language $LOCALE. The simulator is already booted and the tools find it on their own (UDID is set): use the commands of the brief directly. Report anything that does not fit this screen (cut text, off-screen buttons, under the notch or home bar, broken layout)."
 if [ "$AGENT_CLI" = codex ]; then
   # Codex CLI (model codex:<model>): the same commands and files, through scripts/codex_agent.py.
