@@ -340,5 +340,165 @@
     "locale": "en-US",
     "geo": [40.4168, -3.7038],
     "device": {"simulator": "iPhone 17", "ios": 26, "text_size": "large", "theme": "light", "launch_args": ["-testerDemo", "-skipOnboarding", "-debugSeedSampleTable", "-menuScanSample"]}
+  },
+  {
+    "id": "game-nora",
+    "platform": "web",
+    "profile": "Student, 24, plays phone games every day, impatient, skips every text she can.",
+    "goal": "Start at the beginning. FOCUS the first ten minutes: opening, first star, first memory, first game. When did you want to close it, and why?",
+    "locale": "en-US",
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-paolo",
+    "platform": "web",
+    "profile": "Office worker, 52, never plays games, reads slowly, reading glasses.",
+    "goal": "Start at the beginning. FOCUS understanding: is each next step clear without any game experience? Count every moment you did not know what to touch.",
+    "locale": "it-IT",
+    "geo": [
+      45.464,
+      9.19
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "game-ines",
+    "platform": "web",
+    "profile": "Nurse, 31, tired in the evening, plays with one thumb on the sofa.",
+    "goal": "Start at 'home after memory 1' and go on. FOCUS the visits at home: shoes, shelf, dragging things, looking up to the sky. Is dragging clear, and is it worth coming home again?",
+    "locale": "en-GB",
+    "geo": [
+      51.507,
+      -0.127
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-marek",
+    "platform": "web",
+    "profile": "Game designer, 38, looks for structure and rhythm.",
+    "goal": "Play the small game of chapters I, II and III. FOCUS the games: goal clear before it starts, rules, losing and trying again, reward. Rank them from best to worst.",
+    "locale": "en-US",
+    "geo": [
+      50.087,
+      14.421
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-lucia",
+    "platform": "web",
+    "profile": "Teacher, 35, loves stories, reads every line twice.",
+    "goal": "Start at the beginning, read everything until chapter III. FOCUS the story: do you understand who these two are and what happened? Where is it touching, where too much, where do you lose the thread?",
+    "locale": "it-IT",
+    "geo": [
+      41.902,
+      12.496
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "game-tobi",
+    "platform": "web",
+    "profile": "Tester, 29, tries to break things.",
+    "goal": "FOCUS breaking it: tap wildly, drag outside, turn back in the middle, reload in a scene, open pause and settings everywhere, tap twice on everything. Is there any place without a way out?",
+    "locale": "de-DE",
+    "geo": [
+      48.137,
+      11.575
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-hanna",
+    "platform": "web",
+    "profile": "Pensioner, 68, weak eyes, big fingers, large text.",
+    "goal": "Start at the beginning, then settings and chapters. FOCUS reading and touching: text size, contrast, target size, time to read. What can you not read or hit?",
+    "locale": "de-DE",
+    "geo": [
+      53.551,
+      9.994
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "game-kenji",
+    "platform": "web",
+    "profile": "Interface designer, 33, sees every pixel.",
+    "goal": "Visit the menu, chapters, 'Our things', settings, a story card, a game's start and end card, the flat. FOCUS look and layout: one style everywhere, overlaps, cut text, spacing, things that look like buttons and are not.",
+    "locale": "en-US",
+    "geo": [
+      35.676,
+      139.65
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-sofia",
+    "platform": "web",
+    "profile": "Musician, 27, in a long-distance relationship herself.",
+    "goal": "Start at chapter V and play to the end. FOCUS the ending: does it build up, is it touching, is it clear that it is over, and what do you want to do afterwards?",
+    "locale": "it-IT",
+    "geo": [
+      37.502,
+      15.087
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "game-dan",
+    "platform": "web",
+    "profile": "Film editor, 45, notices every second that is too long.",
+    "goal": "Watch the film scenes: harbour, restaurant, the elevator, going to bed, the ending. FOCUS length and timing of every scene and text: what would you cut, what goes too fast?",
+    "locale": "en-US",
+    "geo": [
+      40.713,
+      -74.006
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome",
+      "emulate": "Galaxy S9+",
+      "theme": "dark"
+    }
   }
 ]

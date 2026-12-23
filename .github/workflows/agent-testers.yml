@@ -573,7 +573,8 @@ jobs:
           COLOR_FILTER: ${{ matrix.color_filter }}
           LOCALE: ${{ matrix.locale }}
           GEO: ${{ matrix.geo }}
-          WEB_URL: ${{ inputs.web_url }}
+          # https://secret: the real address lies in the WEB_URL secret, so that neither it nor its key is public
+          WEB_URL: ${{ inputs.web_url == 'https://secret' && secrets.WEB_URL || inputs.web_url }}
           BRIEF: ${{ inputs.bug_report != '' && inputs.brief == 'AGENT_BRIEF.md' && 'briefs/reproduce.md' || inputs.brief }}
           MODEL: ${{ inputs.model }}
           LLM_BASE_URL: ${{ inputs.llm_base_url }}
